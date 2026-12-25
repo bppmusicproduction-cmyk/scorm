@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Time Management: Video Interaktif</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <div id="stage"><video id="v" src="video.mp4" poster="assets/poster.jpg" preload="auto" playsinline aria-label="Video animasi Time Management dengan teks narasi di layar"></video>
+    <button id="big" aria-label="Putar video"><svg viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></svg></button></div>
+  <div id="bar">
+    <button id="play" aria-label="Putar"></button>
+    <div id="track" role="slider" tabindex="0" aria-label="Posisi video" aria-valuemin="0"><i id="fill"></i></div>
+    <span id="time">0:00 / 0:00</span>
+    <button id="mute" aria-label="Matikan suara"></button>
+    <button id="full" aria-label="Layar penuh"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
+  </div>
+  <div id="panel" role="dialog" aria-modal="true" aria-labelledby="qt" hidden></div>
+</div>
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
